@@ -14,10 +14,10 @@
 
 package org.httprpc.helios;
 
-import org.httprpc.sierra.BasicTableModel;
 import org.httprpc.sierra.Outlet;
 import org.httprpc.sierra.RowPanel;
 import org.httprpc.sierra.UILoader;
+import org.httprpc.sierra.table.BasicTableModel;
 
 import javax.swing.JButton;
 import javax.swing.JLabel;
