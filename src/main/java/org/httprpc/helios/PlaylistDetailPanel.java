@@ -202,7 +202,11 @@ public class PlaylistDetailPanel extends CollectionDetailPanel {
         songTable.setFocusTraversalKeys(KeyboardFocusManager.FORWARD_TRAVERSAL_KEYS, null);
         songTable.setFocusTraversalKeys(KeyboardFocusManager.BACKWARD_TRAVERSAL_KEYS, null);
 
-        songTable.setModel(new BasicTableModel<>(Song.class, songs, columnNames, resourceBundle));
+        var songTableModel = new BasicTableModel<>(Song.class, columnNames, songs);
+
+        songTableModel.setResourceBundle(resourceBundle);
+
+        songTable.setModel(songTableModel);
 
         var playlistCellRenderer = new PlaylistCellRenderer();
 
