@@ -24,10 +24,10 @@
 
         <spacer height="4"/>
 
-        <row-panel label="skipIncrement" spacing="2" alignToBaseline="true">
+        <flow-panel label="skipIncrement" spacing="2">
             <number-field name="skipIncrementTextField" columns="2"/>
             <label text="seconds" enabled="false"/>
-        </row-panel>
+        </flow-panel>
     </form-panel>
 
     <separator/>
