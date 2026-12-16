@@ -4,92 +4,68 @@
 
 <column-panel spacing="1" opaque="true" background="Component.borderColor">
     <row-panel spacing="16" padding="4" opaque="true">
-        <row-panel spacing="8" weight="1">
-            <row-panel spacing="2">
-                <column-panel>
-                    <spacer weight="1"/>
-                    <toggle-button name="playPauseButton" focusable="false" style="buttonType: borderless"/>
-                    <spacer weight="1"/>
-                </column-panel>
+        <flow-panel spacing="0" weight="1">
+            <toggle-button name="playPauseButton" focusable="false" style="buttonType: borderless"/>
 
-                <column-panel>
-                    <spacer weight="1"/>
-                    <row-panel>
-                        <button name="previousButton" icon="icons/skip_previous_24dp.svg"
-                            focusable="false"
-                            style="buttonType: borderless"
-                            toolTipText="previous"/>
+            <button name="previousButton" icon="icons/skip_previous_24dp.svg"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="previous"/>
+            <button name="nextButton" icon="icons/skip_next_24dp.svg"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="next"/>
 
-                        <button name="nextButton" icon="icons/skip_next_24dp.svg"
-                            focusable="false"
-                            style="buttonType: borderless"
-                            toolTipText="next"/>
-                    </row-panel>
-                    <spacer weight="1"/>
-                </column-panel>
-            </row-panel>
+            <spacer width="4"/>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <row-panel spacing="2">
-                    <toggle-button name="shuffleButton" icon="icons/shuffle_24dp.svg; 18"
-                        focusable="false"
-                        style="buttonType: borderless"
-                        toolTipText="shuffle"/>
+            <toggle-button name="shuffleButton" icon="icons/shuffle_24dp.svg; 18"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="shuffle"/>
+            <toggle-button name="repeatButton" icon="icons/repeat_24dp.svg; 18"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="repeat"/>
 
-                    <toggle-button name="repeatButton" icon="icons/repeat_24dp.svg; 18"
-                        focusable="false"
-                        style="buttonType: borderless"
-                        toolTipText="repeat"/>
-                </row-panel>
-                <spacer weight="1"/>
-            </column-panel>
+            <spacer width="4"/>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <button name="showQueueButton" icon="icons/segment_24dp.svg; 20"
-                    focusable="false"
-                    style="buttonType: borderless"
-                    toolTipText="showQueue"/>
-                <spacer weight="1"/>
-            </column-panel>
+            <button name="showQueueButton" icon="icons/segment_24dp.svg; 20"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="showQueue"/>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <menu-button name="addButton" icon="icons/add_24dp.svg; 20"
-                    focusable="false"
-                    style="buttonType: borderless"
-                    toolTipText="add">
-                    <menu-item name="addSongsMenuItem" text="songs" icon="icons/folder_24dp.svg; 18"/>
-                    <menu-item name="addPlaylistMenuItem" text="playlist" icon="icons/queue_music_24dp.svg; 18"/>
-                </menu-button>
-                <spacer weight="1"/>
-            </column-panel>
-        </row-panel>
+            <spacer width="4"/>
+
+            <menu-button name="addButton" icon="icons/add_24dp.svg; 20"
+                focusable="false"
+                style="buttonType: borderless"
+                toolTipText="add">
+                <menu-item name="addSongsMenuItem" text="songs" icon="icons/folder_24dp.svg; 18"/>
+                <menu-item name="addPlaylistMenuItem" text="playlist" icon="icons/queue_music_24dp.svg; 18"/>
+            </menu-button>
+        </flow-panel>
 
         <column-panel name="currentSongPanel" spacing="4" weight="1.5">
             <row-panel spacing="8">
-                <column-panel>
-                    <spacer weight="1"/>
+                <flow-panel>
                     <image-pane name="artworkImagePane" size="30"
                         scaleMode="fill-width"
                         border="List.selectionInactiveBackground, 1, solid, 4"/>
-                    <spacer weight="1"/>
-                </column-panel>
+                </flow-panel>
 
                 <column-panel weight="1">
-                    <flow-panel spacing="0">
+                    <row-panel>
                         <label name="songTitleLabel" styleClass="h4" weight="1"/>
                         <button name="goToSongButton" icon="icons/arrow_right_alt_24dp.svg; 12"
                             focusable="false"
                             style="buttonType: borderless"
                             toolTipText="goToSong"/>
-                    </flow-panel>
+                    </row-panel>
 
-                    <flow-panel>
+                    <row-panel>
                         <label name="artistAlbumLabel" styleClass="small" enabled="false" weight="1"/>
                         <label name="timeLabel" styleClass="small" enabled="false"/>
-                    </flow-panel>
+                    </row-panel>
                 </column-panel>
             </row-panel>
 
@@ -99,44 +75,30 @@
         <row-panel spacing="8" weight="1">
             <spacer weight="1"/>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <row-panel>
-                    <label icon="icons/volume_down_24dp.svg; 16" enabled="false"/>
-                    <slider name="volumeSlider" width="100" focusable="false" toolTipText="adjustVolume"/>
-                    <label icon="icons/volume_up_24dp.svg; 16" enabled="false"/>
-                </row-panel>
-                <spacer weight="1"/>
-            </column-panel>
+            <row-panel>
+                <label icon="icons/volume_down_24dp.svg; 16" enabled="false"/>
+                <slider name="volumeSlider" width="100" focusable="false" toolTipText="adjustVolume"/>
+                <label icon="icons/volume_up_24dp.svg; 16" enabled="false"/>
+            </row-panel>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <row-panel spacing="4">
-                    <activity-indicator name="albumArtworkActivityIndicator" indicatorStyle="small"/>
+            <flow-panel>
+                <activity-indicator name="albumArtworkActivityIndicator" indicatorStyle="small"/>
 
-                    <button name="getAlbumArtworkButton" icon="icons/file_download_24dp.svg; 20"
-                        focusable="false"
-                        style="buttonType: borderless"
-                        toolTipText="getAlbumArtwork"/>
-                </row-panel>
-                <spacer weight="1"/>
-            </column-panel>
+                <button name="getAlbumArtworkButton" icon="icons/file_download_24dp.svg; 20"
+                    focusable="false"
+                    style="buttonType: borderless"
+                    toolTipText="getAlbumArtwork"/>
 
-            <column-panel>
-                <spacer weight="1"/>
-                <row-panel spacing="2">
-                    <button name="searchButton" icon="icons/search_24dp.svg; 20"
-                        focusable="false"
-                        style="buttonType: borderless"
-                        toolTipText="search"/>
+                <button name="searchButton" icon="icons/search_24dp.svg; 20"
+                    focusable="false"
+                    style="buttonType: borderless"
+                    toolTipText="search"/>
 
-                    <button name="settingsButton" icon="icons/settings_24dp.svg; 20"
-                        focusable="false"
-                        style="buttonType: borderless"
-                        toolTipText="settings"/>
-                </row-panel>
-                <spacer weight="1"/>
-            </column-panel>
+                <button name="settingsButton" icon="icons/settings_24dp.svg; 20"
+                    focusable="false"
+                    style="buttonType: borderless"
+                    toolTipText="settings"/>
+            </flow-panel>
         </row-panel>
     </row-panel>
 

@@ -26,18 +26,14 @@
     <separator/>
 
     <row-panel>
-        <column-panel>
-            <spacer weight="1"/>
-            <row-panel>
-                <button name="previousButton" icon="icons/chevron_left_24dp.svg; 18"
-                    style="buttonType: borderless"
-                    toolTipText="previous"/>
-                <button name="nextButton" icon="icons/chevron_right_24dp.svg; 18"
-                    style="buttonType: borderless"
-                    toolTipText="next"/>
-            </row-panel>
-            <spacer weight="1"/>
-        </column-panel>
+        <flow-panel spacing="0">
+            <button name="previousButton" icon="icons/chevron_left_24dp.svg; 18"
+                style="buttonType: borderless"
+                toolTipText="previous"/>
+            <button name="nextButton" icon="icons/chevron_right_24dp.svg; 18"
+                style="buttonType: borderless"
+                toolTipText="next"/>
+        </flow-panel>
 
         <spacer weight="1"/>
 
