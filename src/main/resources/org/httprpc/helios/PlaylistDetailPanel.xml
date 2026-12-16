@@ -3,16 +3,18 @@
 <!DOCTYPE column-panel SYSTEM "sierra.dtd">
 
 <column-panel spacing="1" opaque="true" background="Component.borderColor">
-    <row-panel spacing="4" alignToBaseline="true" padding="8" opaque="true" background="Panel.background">
-        <text-field name="nameTextField" focusable="false" editable="false" opaque="false" styleClass="h1" border="none"/>
-        <button name="playButton" icon="icons/play_arrow_24dp.svg; 20"
-            focusable="false"
-            toolTipText="play"
-            style="buttonType: borderless"/>
+    <row-panel spacing="4" padding="8" opaque="true" background="Panel.background">
+        <flow-panel>
+            <text-field name="nameTextField" focusable="false" editable="false" opaque="false" styleClass="h1" border="none"/>
+            <button name="playButton" icon="icons/play_arrow_24dp.svg; 20"
+                focusable="false"
+                toolTipText="play"
+                style="buttonType: borderless"/>
+        </flow-panel>
 
         <spacer weight="1"/>
 
-        <row-panel>
+        <flow-panel spacing="0">
             <menu-button name="removeFromPlaylistButton" icon="icons/remove_24dp.svg; 18"
                 focusable="false"
                 toolTipText="removeFromPlaylist"
@@ -27,7 +29,7 @@
                 focusable="false"
                 toolTipText="deletePlaylist"
                 style="buttonType: borderless"/>
-        </row-panel>
+        </flow-panel>
     </row-panel>
 
     <scroll-pane border="none" weight="1">

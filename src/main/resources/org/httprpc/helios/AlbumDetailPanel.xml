@@ -3,16 +3,18 @@
 <!DOCTYPE column-panel SYSTEM "sierra.dtd">
 
 <column-panel spacing="8">
-    <row-panel spacing="4" alignToBaseline="true">
-        <label name="nameLabel" styleClass="h2" alignmentX="1"/>
-        <button name="playAlbumButton" icon="icons/play_arrow_24dp.svg; 18"
-            focusable="false"
-            toolTipText="playAlbum"
-            style="buttonType: borderless"/>
+    <row-panel>
+        <flow-panel>
+            <label name="nameLabel" styleClass="h2"/>
+            <button name="playAlbumButton" icon="icons/play_arrow_24dp.svg; 18"
+                focusable="false"
+                toolTipText="playAlbum"
+                style="buttonType: borderless"/>
+        </flow-panel>
 
         <spacer weight="1"/>
 
-        <row-panel>
+        <flow-panel spacing="0">
             <button name="editAlbumButton" icon="icons/edit_24dp.svg; 16"
                 focusable="false"
                 toolTipText="editAlbum"
@@ -22,7 +24,7 @@
                 focusable="false"
                 toolTipText="deleteAlbum"
                 style="buttonType: borderless"/>
-        </row-panel>
+        </flow-panel>
     </row-panel>
 
     <row-panel spacing="16">
